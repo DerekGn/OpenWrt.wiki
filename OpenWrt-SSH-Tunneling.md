@@ -80,10 +80,24 @@ To apply t he sshtunnel settings execute the following command from the OpenWrt 
 
 ## Open Firewall Port
 
+The port 22 on the firewall must be opened from the WAN interface. In the luci/admin/network/firewall/rules interface create a rule called Allow-SSH
+
+![firewall](images\firewall.PNG)
+
+Here is the firewall config rule for SSH port 22 from etc/config/firewall
+
+```txt
+config rule
+    option name 'Allow-SSH'
+    option target ACCEPT
+    option src 'wan'
+    option dest_port '22'
+    option proto 'tcp'
+    option family 'ipv4'
+```
 
 ## Test With Putty
 
-### Configure
+## Configure
 
 ## Disable SSH Password Login
-
