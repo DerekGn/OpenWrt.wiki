@@ -98,6 +98,26 @@ config rule
 
 ## Test With Putty
 
-## Configure
+First configure a putty session for SSH. Enter the IP address or DNS name of the OpenWrt router.
+
+![puttyssh](images\PuttySSH.PNG)
+
+In the security settings section under connection->SSH->Auth browse to the generated key file.
+
+![puttyssh](images\PuttyAuth.PNG)
+
+Add a local port redirect for port 443 under connection->SSH->Tunnels
+
+![puttyl](images\PuttyL.PNG)
+
+Add a dynamic port redirect for port 8080 under connection->SSH->Tunnels
+
+![puttyd](images\PuttyD.PNG)
+
+Launch putty
+
+
+## Configure Browser To Use SOCKS Proxy
+
 
 ## Disable SSH Password Login
